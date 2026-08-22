@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #b8b7b4;
+  color: #222;
+  padding: 20px;
+}
+ 
+.cardapio {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+
+.prato {
+  background-color: #eeeeee;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  width: 280px;
+}
+
+.prato:hover {
+  border: 2px solid rgb(77, 47, 2);
+  background-color: rgb(121, 189, 177);
+}
+
+
+.logo{
+  width: 300px;
+}
+
+.destaque{
+    background-color: #cdd8b0;
+  }
+
+.prato img {
+  width: 100%;
+}
+
+.preco{
+  font-size: 18px;
+  color: #555;
+  text-align: right;
+}
+
+.rodape{
+  font-size: 12px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+
+
+@media (max-width: 1192px) {
+
+  .cardapio {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+
+
+
+@media (max-width: 888px) {
+
+  .cardapio {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 624px) {
+
+  .cardapio {
+    grid-template-columns: 1fr;
+  }
+
+}
